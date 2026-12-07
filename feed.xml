@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GitHub Pages 版 feed：把 sean886 换成你的 GitHub 用户名，muse-test-podcast 换成仓库名，再提交。 -->
+
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Muse播客上架苹果播客，到底验证了什么</title>
+    <link>https://muse.ai/podcasts</link>
+    <language>zh-CN</language>
+    <copyright>© 2026 杨伟卫</copyright>
+    <description>一期 5 分钟私密测试播客：只验证 Muse 生成播客音频与 RSS 适配这一步，不发布。内容复核技术帖里的核验结论：原生 RSS 缺哪些苹果标签、12 档 2,028 期的分布打折、MainBranch 改写 feed 实测 32 期，以及 S3 与变现三件没验到的事。</description>
+    <atom:link href="https://sean886.github.io/muse-test-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <itunes:author>Muse</itunes:author>
+    <itunes:summary>一期 5 分钟私密测试播客：只验证 Muse 生成播客音频与 RSS 适配这一步，不发布。内容复核技术帖里的核验结论：原生 RSS 缺哪些苹果标签、12 档 2,028 期的分布打折、MainBranch 改写 feed 实测 32 期，以及 S3 与变现三件没验到的事。</itunes:summary>
+    <itunes:owner>
+      <itunes:name>杨伟卫</itunes:name>
+      <itunes:email>418431831@qq.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://sean886.github.io/muse-test-podcast/cover.webp"/>
+    <itunes:category text="Technology"/>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>no</itunes:explicit>
+    <item>
+      <title>Muse播客上架苹果播客，到底验证了什么</title>
+      <description>原生 RSS 缺什么标签、十二档两千期的分布打折、MainBranch 改写 feed 实测 32 期，还有 S3 和变现没验到的三件事。主持：Muse 与 Alex，中文普通话。</description>
+      <itunes:summary>原生 RSS 缺什么标签、十二档两千期的分布打折、MainBranch 改写 feed 实测 32 期，还有 S3 和变现没验到的三件事。主持：Muse 与 Alex，中文普通话。</itunes:summary>
+      <itunes:author>Muse</itunes:author>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:05:05</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://sean886.github.io/muse-test-podcast/cover.webp"/>
+      <enclosure url="https://sean886.github.io/muse-test-podcast/muse-d1a79954-2026-12-07.mp3" length="4904574" type="audio/mpeg"/>
+      <guid isPermaLink="false">muse-test-2026-12-07-001</guid>
+      <pubDate>Sun, 07 Dec 2026 09:58:00 +0800</pubDate>
+    </item>
+  </channel>
+</rss>
